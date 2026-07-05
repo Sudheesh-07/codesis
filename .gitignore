@@ -27,5 +27,3 @@ db.sqlite3
 .DS_Store
 Thumbs.db
 
-# Stitch reference images (not part of project)
-stitch_ref/
